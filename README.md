@@ -1,4 +1,4 @@
-# Plain Rice, Chosen Not Served
+# Half Blended, Half Remembered
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4.svg)](https://make.fun/c/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
 [![rank](https://make.fun/badge/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/duckey11/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4/rank.svg)](https://make.fun/c/u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4)
